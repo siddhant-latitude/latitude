@@ -1,0 +1,60 @@
+{
+  "_note": "first_note rewritten 2026-11-28: agent drafts claimed speeds/prices Latitude doesn't publish and a beta market (Kenya). Notes now claim only local-currency payouts into live markets.",
+  "Prolific": {
+    "first_note": "Your FAQ makes participants wait for £6 and leaves out Colombia. Latitude pays any amount into local bank accounts in Colombia, the UK and across SEPA."
+  },
+  "Preply": {
+    "first_note": "Preply tutors lose 2% to PayPal or a Payoneer fee on every withdrawal. Latitude pays them in local currency into bank accounts in Brazil, India, Mexico and Europe."
+  },
+  "Workana": {
+    "first_note": "Payoneer holds your freelancers' payouts under $50 and PayPal takes 2%. Latitude pays any amount into local bank accounts in Argentina, Brazil, Colombia and Mexico."
+  },
+  "JoinBrands": {
+    "first_note": "PayPal is your only payout option, once a week, just as you expand to the UK and Germany. Latitude pays creators into local UK and euro bank accounts."
+  },
+  "Contra": {
+    "first_note": "Your help center passes Payoneer and SWIFT fees on to freelancers. Latitude pays them in local currency into bank accounts across LatAm, India and Europe."
+  },
+  "clickworker (LXT)": {
+    "first_note": "Your workers need €20 before Payoneer pays out, then lose €12 on euro accounts. Latitude pays any amount into SEPA, UK, Indian and Brazilian bank accounts."
+  },
+  "Too Lost": {
+    "first_note": "Artists abroad pay up to $22 per PayPal payout on small royalties. Latitude pays royalties into local bank accounts in Brazil, Mexico, India and Europe."
+  },
+  "Mercor": {
+    "first_note": "Your experts wait 7 days for a first payout, and Brazil goes through Wise. Latitude pays local currency into Brazilian, Indian, Mexican and Philippine bank accounts."
+  },
+  "Cambly": {
+    "first_note": "Cambly just dropped PayPal after passing its fee to tutors. Latitude pays tutors in local currency into bank accounts in the Philippines, Brazil, Mexico and India."
+  },
+  "Fourthwall": {
+    "first_note": "Brazilian creators wait for $35 and a manual bill.com payout. Latitude pays any amount into Brazilian bank accounts in reais, through one API."
+  },
+  "PartnerStack": {
+    "first_note": "Your partners pay $2.25 plus 0.25% per Stripe payout, or 2% on PayPal. Latitude pays commissions in local currency across LatAm, India and Europe."
+  },
+  "Gumroad": {
+    "first_note": "Creators in some countries face higher minimums and USD-only PayPal. Latitude pays local currency into bank accounts in India, Brazil, Mexico and Europe."
+  },
+  "Insense": {
+    "first_note": "Bank withdrawals need a US routing number, so creators abroad fall back to PayPal. Latitude pays them into local bank accounts across LatAm, India and Europe."
+  },
+  "Storyblocks": {
+    "first_note": "Your FAQ tells contributors to hold earnings to dodge $20 to $25 wire fees. Latitude pays any amount into local bank accounts in Europe, the UK, Brazil and India."
+  },
+  "Cameo": {
+    "first_note": "Talent outside Stripe's countries falls back to PayPal in USD. Latitude pays local currency into bank accounts across LatAm, India, the Philippines and Europe."
+  },
+  "Sapien": {
+    "first_note": "Your labelers in the Philippines and India earn USDC but still have to cash out. Latitude turns USDC into local Philippine and Indian bank deposits."
+  },
+  "Toloka (Mindrift)": {
+    "first_note": "Mindrift turns away experts Payoneer and Tipalti can't reach, and Toloka keeps a $20 minimum. Latitude pays local currency across LatAm, India and Europe."
+  },
+  "Deccan AI": {
+    "first_note": "You pay thousands of Indian experts every month from the US. Latitude pays each one in rupees straight into their Indian bank account, through one API."
+  },
+  "micro1": {
+    "first_note": "micro1 pays experts twice a month through Wise, Revolut and AstroPay. Latitude pays local currency into bank accounts in India, Brazil and Mexico from one API."
+  }
+}
