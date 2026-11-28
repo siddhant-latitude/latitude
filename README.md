@@ -1,4 +1,4 @@
-# latitude-prospects
+# latitude
 
 Which platforms need [Latitude](https://www.latitude.xyz) most? A small, rerunnable prospect model built for my open application to Latitude (Siddhant Tiwary, [siddhanttiwary.com](https://siddhanttiwary.com)).
 
